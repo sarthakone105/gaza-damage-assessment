@@ -1,0 +1,4 @@
+metric,value
+damaged_in_any_snapshot_ha (ever damaged),10787.5
+damaged_in_all_snapshots_ha (persistent),86.1
+snapshots_used,"month 1, month 3, month 6, month 12"

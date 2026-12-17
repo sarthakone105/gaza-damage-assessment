@@ -1,0 +1,9 @@
+metric,value
+mean_NDVI_before (Jun-Oct 2023),0.202
+mean_NDVI_after (Jun-Sep 2024),0.128
+area_NDVI>=0.3_before_ha,7772.6
+area_NDVI>=0.3_after_ha,1787.3
+vegetated_area_change_ha,-5985.3
+vegetated_area_change_pct,-77.0
+mean_NDVI_before_in_damaged_pixels,0.308
+mean_NDVI_after_in_damaged_pixels,0.168

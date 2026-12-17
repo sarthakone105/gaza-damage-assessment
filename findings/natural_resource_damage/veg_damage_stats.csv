@@ -1,0 +1,5 @@
+file,month_after_event,damaged_pixels,damaged_ha
+veg_damage_month1.tif,1,123711,1237.1
+veg_damage_month3.tif,3,476874,4768.7
+veg_damage_month6.tif,6,533116,5331.2
+veg_damage_month12.tif,12,472079,4720.8

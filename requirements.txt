@@ -1,0 +1,7 @@
+numpy
+pandas
+geopandas
+rasterio
+shapely
+scipy
+matplotlib
