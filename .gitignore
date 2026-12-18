@@ -1,3 +1,7 @@
-gpkg/
-*.pdf
+gpkg/unosat_dec2024.gpkg
+Problem_Statement_Damage_Assessment.pdf
+report/*.docx
+tif/S2_*_composite.tif
+*.aux.xml
+.~lock*
 __pycache__/
